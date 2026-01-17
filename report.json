@@ -1,0 +1,16 @@
+{
+  "totalRequestsCount" : 256,
+  "responseSizeInBytes" : {
+    "average" : 206,
+    "max" : 3318
+  },
+  "responseCodes" : {
+    "304" : 139,
+    "404" : 103,
+    "200" : 14
+  },
+  "topResources" : {
+    "/downloads/product_1" : 145,
+    "/downloads/product_2" : 111
+  }
+}
